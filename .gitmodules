@@ -1,0 +1,6 @@
+[submodule "Debugger_Extension"]
+	path = Debugger_Extension
+	url = https://github.com/Logaesh2003/Debugger-extension.git
+[submodule "Debugger_Backend"]
+	path = Debugger_Backend
+	url = https://github.com/Logaesh2003/Debugger-backend.git
